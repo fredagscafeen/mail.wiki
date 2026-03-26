@@ -1,4 +1,4 @@
-Welcome to the DatMail Repository
+Welcome to the DatMail Repository Wiki
 
 ## Table of contents
 
