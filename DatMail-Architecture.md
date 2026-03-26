@@ -1,10 +1,8 @@
-# DatMail Architecture
-
 An SMTP mailing-list forwarder for `@fredagscafeen.dk`. It listens for inbound mail, expands list recipients via a shared PostgreSQL database, applies policy checks, and relays to a downstream MTA.
 
 **Stack:** Python 3.8, [emailtunnel](https://github.com/TK-IT/emailtunnel) + aiosmtpd, psycopg2 (PostgreSQL), Docker.
 
-## Architecture
+## Architecture Diagram
 
 ```mermaid
 flowchart LR
