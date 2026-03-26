@@ -1,4 +1,6 @@
 Welcome to the DatMail Repository
 
-## Topics
+## Table of contents
+
+- [DatMail Architecture](https://github.com/fredagscafeen/mail/wiki/DatMail-Architecture)
 
