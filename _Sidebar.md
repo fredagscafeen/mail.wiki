@@ -8,6 +8,7 @@ Published navigation for the DatMail developer wiki.
 - [Architecture](Architecture)
 - [Message Flows](Message-Flows)
 - [API Reference](API-Reference)
+- [SES Integration](SES-Integration)
 - [Code Map](Code-Map)
 
 ## By topic
@@ -19,6 +20,7 @@ Published navigation for the DatMail developer wiki.
 - [Failure monitoring](Message-Flows)
 - [DatMail control API](API-Reference)
 - [Django integration API](API-Reference)
+- [SES relay path](SES-Integration)
 - [Configuration notes](Code-Map)
 - [Tests worth reading first](Code-Map)
 

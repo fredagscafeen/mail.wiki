@@ -31,6 +31,7 @@ That makes the runtime architecture a mix of **SMTP**, **HTTP APIs**, and **obje
 | [Architecture](Architecture) | System boundaries, runtime components, and startup model |
 | [Message Flows](Message-Flows) | Forwarding, drop, resend, and monitoring paths |
 | [API Reference](API-Reference) | DatMail-owned endpoints and external APIs DatMail depends on |
+| [SES Integration](SES-Integration) | How the current Postfix-to-SES relay path works |
 | [Code Map](Code-Map) | Where the important code lives and what each file is responsible for |
 | [(Legacy) DatMail Architecture]((Legacy)-DatMail-Architecture) | Preserved older architecture notes for historical context |
 
