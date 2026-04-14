@@ -33,3 +33,28 @@ That makes the runtime architecture a mix of **SMTP**, **HTTP APIs**, and **obje
 | [API Reference](API-Reference) | DatMail-owned endpoints and external APIs DatMail depends on |
 | [Code Map](Code-Map) | Where the important code lives and what each file is responsible for |
 | [(Legacy) DatMail Architecture]((Legacy)-DatMail-Architecture) | Preserved older architecture notes for historical context |
+
+## Clone and update this wiki
+
+The wiki is stored in its own Git repository:
+
+```bash
+git clone git@github.com:fredagscafeen/mail.wiki.git
+cd mail.wiki
+git pull --rebase origin master
+```
+
+After editing wiki pages:
+
+```bash
+git add .
+git commit -m "docs: update wiki"
+git push origin master
+```
+
+If your push is rejected because the remote moved first:
+
+```bash
+git pull --rebase origin master
+git push origin master
+```
