@@ -1,25 +1,27 @@
 # DatMail docs
 
-This sidebar is written to live next to the in-repo docs now and be easy to copy into a future GitHub wiki later.
+Published navigation for the DatMail developer wiki.
 
 ## Read first
 
-- [Overview](README.md)
-- [Architecture](architecture.md)
-- [Message flows](message-flows.md)
-- [Code map](code-map.md)
+- [Home](Home)
+- [Architecture](Architecture)
+- [Message Flows](Message-Flows)
+- [API Reference](API-Reference)
+- [Code Map](Code-Map)
 
 ## By topic
 
-- [System architecture](architecture.md)
-- [Inbound forwarding flow](message-flows.md)
-- [Rejection and drop behavior](message-flows.md)
-- [Resend flow](message-flows.md)
-- [Failure monitoring](message-flows.md)
-- [Configuration notes](code-map.md)
-- [Tests worth reading first](code-map.md)
+- [System architecture](Architecture)
+- [Inbound forwarding flow](Message-Flows)
+- [Rejection and drop behavior](Message-Flows)
+- [Resend flow](Message-Flows)
+- [Failure monitoring](Message-Flows)
+- [DatMail control API](API-Reference)
+- [Django integration API](API-Reference)
+- [Configuration notes](Code-Map)
+- [Tests worth reading first](Code-Map)
 
-## For future wiki migration
+## History
 
-- Keep this file as the navigation source of truth.
-- If these pages are copied into a GitHub wiki, update links from file paths to wiki page names.
+- [(Legacy) DatMail Architecture]((Legacy)-DatMail-Architecture)

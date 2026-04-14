@@ -1,3 +1,5 @@
+# Architecture
+
 ## System overview
 
 The current `master` branch runs DatMail as an SMTP forwarder with two side channels:

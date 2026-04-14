@@ -1,3 +1,5 @@
+# Message Flows
+
 ## 1. Normal inbound forwarding
 
 This is the main happy path for a message sent to a Fredagscafeen mailing list.
