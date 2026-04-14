@@ -6,7 +6,7 @@ This is the main happy path for a message sent to a Fredagscafeen mailing list.
 
 
 <details>
-<summary>Se mermaid kode</summary>
+<summary>See mermaid code</summary>
 
 ```mermaid
 ---
