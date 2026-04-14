@@ -6,15 +6,15 @@ These pages describe the **current `master` branch** rather than the older Postg
 
 | Page | Purpose |
 | --- | --- |
-| [architecture.md](architecture.md) | System boundaries, runtime components, and how the services fit together |
-| [message-flows.md](message-flows.md) | Step-by-step delivery, rejection, DSN, and resend flows |
-| [code-map.md](code-map.md) | Where the important code lives and what each file is responsible for |
+| [Architecture](https://github.com/fredagscafeen/mail/wiki/Architecture) | System boundaries, runtime components, and how the services fit together |
+| [Message Flows](https://github.com/fredagscafeen/mail/wiki/Message-Flows) | Step-by-step delivery, rejection, DSN, and resend flows |
+| [Code Map](https://github.com/fredagscafeen/mail/wiki/Code-Map) | Where the important code lives and what each file is responsible for |
 
 ## Reading order
 
-1. Start with [architecture.md](architecture.md) for the big picture.
-2. Read [message-flows.md](message-flows.md) to understand what happens to a message in each path.
-3. Use [code-map.md](code-map.md) when you need to jump into the implementation.
+1. Start with [Architecture](https://github.com/fredagscafeen/mail/wiki/Architecture) for the big picture.
+2. Read [Message Flows](https://github.com/fredagscafeen/mail/wiki/Message-Flows) to understand what happens to a message in each path.
+3. Use [Code Map](https://github.com/fredagscafeen/mail/wiki/Code-Map) when you need to jump into the implementation.
 
 ## At a glance
 
