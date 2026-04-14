@@ -1,5 +1,3 @@
-# SES Integration
-
 This page documents the **current `master` branch** SES integration as implemented today.
 
 ## Summary
