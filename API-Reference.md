@@ -1,5 +1,3 @@
-# API Reference
-
 This page documents the APIs DatMail **exposes** and the APIs it **depends on**.
 
 ## Overview
