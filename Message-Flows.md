@@ -47,7 +47,7 @@ sequenceDiagram
 2. Assigns an envelope UUID and stores the original `.eml` to object storage.
 3. Detects and diverts DSNs before normal list processing.
 4. Runs local rejection checks (`reject()`).
-5. Pulls spam-filter state from Django and rejects blocked senders.
+5. Applies spam-filter rules from Django, except for the explicitly allowed `drinx.dk` sender domain, which bypasses those rules.
 6. Verifies internal-only posting rights when needed.
 7. Expands the local list address through the Django mail-list API.
 8. Adds list headers and rewrites `From` / `Reply-To` when configured.
@@ -63,7 +63,7 @@ flowchart TD
     DSN -->|yes| StoreDSN["Parse DSN and store failure under error/"]
     DSN -->|no| Reject{"reject() checks pass?"}
     Reject -->|no| DropReject["Store failure under error/ and report DROPPED"]
-    Reject -->|yes| Spam{"Spam-filter allows sender domain?"}
+    Reject -->|yes| Spam{"Spam-filter allows sender domain, or is it explicitly exempt?"}
     Spam -->|no| DropSpam["Store failure under error/ and report DROPPED"]
     Spam -->|yes| Auth{"Allowed to post to internal-only list?"}
     Auth -->|no| DropAuth["Store failure under error/ and report DROPPED"]
